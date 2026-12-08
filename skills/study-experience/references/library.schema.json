@@ -1,0 +1,348 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Distillr study library 1.0",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "distillr-study-library"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "library_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 12000
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "contributors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 100
+          },
+          "alias": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 12000
+          },
+          "province": {
+            "const": "广东"
+          },
+          "graduation_year": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1900,
+            "maximum": 2200
+          },
+          "subjects": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12000
+            },
+            "maxItems": 80
+          },
+          "background": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 12000
+          }
+        },
+        "required": [
+          "id",
+          "alias",
+          "province",
+          "graduation_year",
+          "subjects",
+          "background"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 2000
+    },
+    "experiences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 100
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "contributor_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 100
+          },
+          "topic": {
+            "enum": [
+              "study-method",
+              "study-planning",
+              "time-management",
+              "mindset",
+              "subject-selection",
+              "college-application"
+            ]
+          },
+          "subjects": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12000
+            },
+            "maxItems": 80
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 12000
+          },
+          "problem": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 12000
+          },
+          "context": {
+            "type": "object",
+            "properties": {
+              "stage": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "maxLength": 12000
+              },
+              "baseline": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "maxLength": 12000
+              },
+              "goal": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "maxLength": 12000
+              },
+              "constraints": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 12000
+                },
+                "maxItems": 80
+              }
+            },
+            "required": [
+              "stage",
+              "baseline",
+              "goal",
+              "constraints"
+            ],
+            "additionalProperties": false
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12000
+            },
+            "maxItems": 80,
+            "minItems": 1
+          },
+          "rationale": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 12000
+          },
+          "observed_outcome": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 12000
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12000
+            },
+            "maxItems": 80
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                  "maxLength": 100
+                },
+                "source_type": {
+                  "enum": [
+                    "text",
+                    "chat-text",
+                    "chat-image",
+                    "interview"
+                  ]
+                },
+                "basis": {
+                  "enum": [
+                    "first-person",
+                    "second-hand",
+                    "uncertain"
+                  ]
+                },
+                "summary": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 12000
+                }
+              },
+              "required": [
+                "source_id",
+                "source_type",
+                "basis",
+                "summary"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 100
+          },
+          "open_questions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12000
+            },
+            "maxItems": 80
+          },
+          "relations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "enum": [
+                    "supports",
+                    "complements",
+                    "conflicts",
+                    "supersedes"
+                  ]
+                },
+                "experience_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                  "maxLength": 100
+                }
+              },
+              "required": [
+                "type",
+                "experience_id"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 100
+          },
+          "review": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "draft",
+                  "reviewed"
+                ]
+              },
+              "reviewed_at": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "status",
+              "reviewed_at"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "revision",
+          "contributor_id",
+          "topic",
+          "subjects",
+          "title",
+          "problem",
+          "context",
+          "steps",
+          "rationale",
+          "observed_outcome",
+          "limitations",
+          "evidence",
+          "open_questions",
+          "relations",
+          "review"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 20000
+    }
+  },
+  "required": [
+    "format",
+    "schema_version",
+    "library_id",
+    "revision",
+    "title",
+    "created_at",
+    "updated_at",
+    "contributors",
+    "experiences"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,4350 @@
+{
+  "format": "distillr-study-library",
+  "schema_version": "1.0",
+  "library_id": "c43bb63c-5eb6-5fed-b0ca-9a271b4bdcaa",
+  "revision": 1,
+  "title": "模拟经验库：广东高中阶段学习与生活百条经验（虚构测试数据，不是真实学长经验）",
+  "created_at": "2026-11-01T14:30:00+08:00",
+  "updated_at": "2026-11-01T14:30:00+08:00",
+  "contributors": [
+    {
+      "id": "contributor-qingning",
+      "alias": "青柠学姐",
+      "province": "广东",
+      "graduation_year": 2024,
+      "subjects": [
+        "物理",
+        "化学",
+        "生物"
+      ],
+      "background": "高一数学和物理基础一般，靠调整方法在高三稳定在年级前列；作息规律，坚持每天运动；本科就读理工科专业。"
+    },
+    {
+      "id": "contributor-haifeng",
+      "alias": "海风学长",
+      "province": "广东",
+      "graduation_year": 2023,
+      "subjects": [
+        "物理",
+        "化学",
+        "地理"
+      ],
+      "background": "数理一直较强，英语曾是明显短板，高二起系统补齐；寄宿制，周末回家；本科就读工科专业。"
+    },
+    {
+      "id": "contributor-mumian",
+      "alias": "木棉学姐",
+      "province": "广东",
+      "graduation_year": 2025,
+      "subjects": [
+        "历史",
+        "政治",
+        "地理"
+      ],
+      "background": "语文和历史较强，数学中等偏上；喜欢阅读和写作，高中参加过文学社；本科就读人文社科类专业。"
+    },
+    {
+      "id": "contributor-rongshu",
+      "alias": "榕树学长",
+      "province": "广东",
+      "graduation_year": 2024,
+      "subjects": [
+        "物理",
+        "生物",
+        "地理"
+      ],
+      "background": "走读生，单程通勤约四十分钟；成绩从中游稳步上升；坚持打篮球；本科就读医学相关专业。"
+    },
+    {
+      "id": "contributor-chenxing",
+      "alias": "晨星学姐",
+      "province": "广东",
+      "graduation_year": 2025,
+      "subjects": [
+        "历史",
+        "政治",
+        "生物"
+      ],
+      "background": "高二曾因考试焦虑影响发挥，后通过作息调整和与家人沟通逐步恢复；本科就读师范类专业。"
+    },
+    {
+      "id": "contributor-zhuying",
+      "alias": "竹影学长",
+      "province": "广东",
+      "graduation_year": 2023,
+      "subjects": [
+        "物理",
+        "化学",
+        "政治"
+      ],
+      "background": "高一参加过学科竞赛，高二上学期决定回归高考主线；住校；本科就读理科专业。"
+    },
+    {
+      "id": "contributor-yunduo",
+      "alias": "云朵学姐",
+      "province": "广东",
+      "graduation_year": 2024,
+      "subjects": [
+        "物理",
+        "化学",
+        "生物"
+      ],
+      "background": "高一高二担任社团负责人，兼顾活动与学习；高三前不熬夜；本科就读计算机相关专业。"
+    },
+    {
+      "id": "contributor-shancha",
+      "alias": "山茶学长",
+      "province": "广东",
+      "graduation_year": 2025,
+      "subjects": [
+        "物理",
+        "地理",
+        "政治"
+      ],
+      "background": "成绩中上，高考志愿填报时做过较完整的信息收集；喜欢长跑；本科就读经管类专业。"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "experience-001",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "study-method",
+      "subjects": [
+        "语文"
+      ],
+      "title": "作文素材按主题整理成小卡片",
+      "problem": "议论文写作时想不起合适的论据，或者论据总是老三样。",
+      "context": {
+        "stage": "高一下到高三",
+        "baseline": "作文分数中等，论据单一",
+        "goal": "建立可反复调用的素材库",
+        "constraints": [
+          "每周只额外投入约一小时",
+          "不额外买大量作文素材书"
+        ]
+      },
+      "steps": [
+        "每天看新闻或读书时，遇到触动的事例只记一句话事实和一句话可用角度",
+        "按“责任、创新、家国、个人成长、科技与人文”等常见主题给卡片分类",
+        "每周日花二十分钟把本周卡片归类，删掉重复或太冷门的",
+        "写作文前先翻对应主题卡片，挑一到两个最贴切的，而不是堆砌"
+      ],
+      "rationale": "论据贵在贴切和新鲜，按主题归类后检索速度快，考场上能迅速调出。",
+      "observed_outcome": "高三模考作文分数比高一平均提高约五到八分，老师评语从“论据陈旧”变为“材料使用恰当”。",
+      "limitations": [
+        "素材积累不能代替审题和论证结构训练",
+        "只摘抄不思考角度的话，考场上仍然用不出来"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“作文素材按主题整理成小卡片”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-002",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "study-method",
+      "subjects": [
+        "语文"
+      ],
+      "title": "议论文先练结构再练文采",
+      "problem": "作文常被评为“结构松散、论证层次不清”。",
+      "context": {
+        "stage": "高二",
+        "baseline": "能写出漂亮句子但段落之间逻辑弱",
+        "goal": "让文章层次清晰、分论点递进",
+        "constraints": [
+          "课内作文每两周一篇"
+        ]
+      },
+      "steps": [
+        "每次正式写之前先用五分钟列提纲：中心论点、三个分论点及其关系（并列/递进/对比）",
+        "每个分论点段落按“观点句—阐释—例证—回扣”四步写",
+        "写完后只看每段第一句，检查能否连成一篇完整的论证",
+        "请老师或同学只评结构，不评辞藻"
+      ],
+      "rationale": "阅卷老师时间有限，清晰的结构最容易被识别并给到基础分。",
+      "observed_outcome": "两个月后作文稳定进入二类文上段。",
+      "limitations": [
+        "结构化写法用久了容易模板化，高三需要在结构稳定后再追求思想深度"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“议论文先练结构再练文采”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-001"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-003",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "study-method",
+      "subjects": [
+        "语文"
+      ],
+      "title": "古诗文默写用“理解+错字本”而非死背",
+      "problem": "名句默写总是会背但写错字，丢分可惜。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "默写题经常扣一到两分",
+        "goal": "默写题稳定满分",
+        "constraints": []
+      },
+      "steps": [
+        "背诵前先弄懂每句意思，尤其是容易混的字（如“暮”与“幕”）从字义去区分",
+        "建立默写错字本，只记写错的字和正确写法，并注上字义",
+        "每周抽两次、每次十分钟，用默写而非朗读来检查",
+        "考前一周集中过一遍错字本"
+      ],
+      "rationale": "错字多数源于不理解字义，理解后同一个字很少再错。",
+      "observed_outcome": "高三下学期默写题基本不再失分。",
+      "limitations": [
+        "对于理解型默写（情境默写），还需要熟悉每篇的主旨"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“古诗文默写用“理解+错字本”而非死背”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-004",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "study-method",
+      "subjects": [
+        "语文"
+      ],
+      "title": "现代文阅读按题型建立答题思路",
+      "problem": "现代文阅读主观题答不到点上，感觉看懂了文章却拿不到分。",
+      "context": {
+        "stage": "高二下",
+        "baseline": "主观题平均得分率约六成",
+        "goal": "提高主观题得分率",
+        "constraints": [
+          "每周做两篇阅读，不刷大量套题"
+        ]
+      },
+      "steps": [
+        "把常见题型分成：作用题、赏析题、概括题、探究题",
+        "每做完一篇，对照答案找出采分点，归纳到对应题型的思路笔记里",
+        "答题时先看分值估计要点数，分点作答，每点“术语+文本内容+效果”",
+        "每隔一个月重读笔记，合并相似的思路"
+      ],
+      "rationale": "答案的采分点有规律，精做比多做更能看清规律。",
+      "observed_outcome": "主观题得分率提升到七成五左右。",
+      "limitations": [
+        "思路是辅助，不能代替细读文本；文学类文本仍需靠平时阅读积累语感"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“现代文阅读按题型建立答题思路”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-005",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "study-method",
+      "subjects": [
+        "语文"
+      ],
+      "title": "理科生每天十五分钟碎片阅读保持语感",
+      "problem": "理科学习时间多，语文容易被挤掉，语感下滑。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "语文中等",
+        "goal": "不额外占用大块时间也能保持语文水平",
+        "constraints": [
+          "理科作业量较大"
+        ]
+      },
+      "steps": [
+        "午饭后或睡前固定十五分钟读一篇时评或散文",
+        "读完用一句话概括文章观点，偶尔摘抄一个好句",
+        "周末选一篇印象深的，口头复述给家人听"
+      ],
+      "rationale": "语文是长期积累的学科，稳定的小剂量输入比考前突击有效。",
+      "observed_outcome": "语文成绩保持稳定，作文语言表达评价有所提升。",
+      "limitations": [
+        "这个做法保底作用强，提分需要配合专项训练"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“理科生每天十五分钟碎片阅读保持语感”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-004"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-006",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "study-method",
+      "subjects": [
+        "语文"
+      ],
+      "title": "文言文实词虚词在课文里复习",
+      "problem": "文言文翻译题经常把关键实词译错。",
+      "context": {
+        "stage": "高二",
+        "baseline": "翻译题扣分较多",
+        "goal": "掌握高频实词虚词",
+        "constraints": []
+      },
+      "steps": [
+        "不单独背实词表，而是从课本篇目中整理出现的高频实词，记录例句",
+        "做题遇到不会的实词，回课本找同义用法",
+        "翻译时先圈出得分点词（实词、虚词、特殊句式），逐一落实再连成句"
+      ],
+      "rationale": "高考文言实词多数在课本中出现过，课本语境记忆更牢。",
+      "observed_outcome": "翻译题得分明显提高，很少整句意思译偏。",
+      "limitations": [
+        "课外篇目的生僻词仍需借助上下文推断"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“文言文实词虚词在课文里复习”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-007",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "study-method",
+      "subjects": [
+        "数学"
+      ],
+      "title": "错题本只记“错因+关键一步”",
+      "problem": "抄整道错题太费时间，错题本记了却很少翻。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "数学中等，常在同类题上反复出错",
+        "goal": "让错题本真正可复习",
+        "constraints": [
+          "每天数学自主时间约四十分钟"
+        ]
+      },
+      "steps": [
+        "错题不全抄，只剪贴或简写题干",
+        "用红笔写出错因分类：概念不清、思路没想到、计算失误、审题错误",
+        "只写出解题的关键一步或突破口，不抄完整答案",
+        "每周末翻一次本周错题，遮住关键一步自己重做；做对两次就打勾不再看"
+      ],
+      "rationale": "错题本的价值在于复盘而不是抄写，精简后才有时间反复看。",
+      "observed_outcome": "同类题重复出错明显减少，高三数学稳定在一百二十分以上。",
+      "limitations": [
+        "计算失误类错误靠错题本作用有限，需要配合计算习惯训练"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“错题本只记“错因+关键一步””的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-008",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "study-method",
+      "subjects": [
+        "数学"
+      ],
+      "title": "导数压轴题分步拿分",
+      "problem": "看到导数大题最后一问就放弃，整题得分偏低。",
+      "context": {
+        "stage": "高三",
+        "baseline": "导数题通常只拿第一问",
+        "goal": "在不耗费过多时间的前提下多拿步骤分",
+        "constraints": [
+          "考试时间紧"
+        ]
+      },
+      "steps": [
+        "把导数题常见问法分类：单调性讨论、极值最值、恒成立、零点个数、证明不等式",
+        "每类整理一到两个通用起手步骤，例如求导、定义域、分类讨论的分界点",
+        "考场上即使最后一问不会，也写出求导、构造函数、单调性分析等步骤",
+        "平时练习限时十五分钟，超时就看答案学思路，不死磕"
+      ],
+      "rationale": "高考按步骤给分，写出规范的前几步往往就有一半分。",
+      "observed_outcome": "导数题平均得分从五六分提高到八九分。",
+      "limitations": [
+        "对基础薄弱的同学，应先保证前面题目正确率，再考虑压轴题"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“导数压轴题分步拿分”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-009",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "study-method",
+      "subjects": [
+        "数学"
+      ],
+      "title": "计算失误靠“慢写一步”和草稿分区",
+      "problem": "会做的题算错，每次考试因计算丢十分左右。",
+      "context": {
+        "stage": "高二",
+        "baseline": "思路基本会，计算失误多",
+        "goal": "减少计算丢分",
+        "constraints": []
+      },
+      "steps": [
+        "草稿纸对折分区，按题号从左到右书写，方便回查",
+        "容易出错的步骤（移项、去括号、符号）多写一步，不跳步",
+        "每题做完代入特殊值或估算检验",
+        "错题本单列一页“我的计算陷阱”，考前看一眼"
+      ],
+      "rationale": "多数计算错误来自跳步和草稿混乱，规范书写比单纯“细心点”更可操作。",
+      "observed_outcome": "一个学期后计算失误丢分降到三分以内。",
+      "limitations": [
+        "写得慢会影响速度，需要在平时限时训练中找到平衡"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“计算失误靠“慢写一步”和草稿分区”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-007"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-010",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "study-method",
+      "subjects": [
+        "数学"
+      ],
+      "title": "回归课本定义推导公式",
+      "problem": "公式记得多但变形题不会用，概念题容易错。",
+      "context": {
+        "stage": "高二",
+        "baseline": "竞赛经历让题型见得多，但基础概念有漏洞",
+        "goal": "夯实概念",
+        "constraints": []
+      },
+      "steps": [
+        "每章复习时先合上书，自己写出核心定义和公式推导",
+        "推不出来的地方回课本看原文和例题",
+        "对每个公式写出适用条件和常见易错情形"
+      ],
+      "rationale": "能推导的公式才能灵活变形，条件意识能避免误用。",
+      "observed_outcome": "选择填空的概念性失误明显减少。",
+      "limitations": [
+        "时间有限时优先推导高频公式，不必每个都推"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“回归课本定义推导公式”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-011",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "study-method",
+      "subjects": [
+        "数学"
+      ],
+      "title": "选择填空限时专项练习",
+      "problem": "选填部分用时过长，导致后面大题时间不够。",
+      "context": {
+        "stage": "高三上",
+        "baseline": "选填正确率尚可，但用时超过五十分钟",
+        "goal": "将选填控制在四十分钟内",
+        "constraints": [
+          "每周练两次"
+        ]
+      },
+      "steps": [
+        "每次拿一套选填题，计时完成，记录用时和错题",
+        "总结特殊值法、排除法、数形结合等小题技巧",
+        "某题超过三分钟就先跳过做标记"
+      ],
+      "rationale": "小题追求又快又准，限时训练能建立节奏感。",
+      "observed_outcome": "选填用时稳定在三十五到四十分钟，正确率不降。",
+      "limitations": [
+        "技巧不能替代基本功，对概念不熟时用技巧容易出错"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“选择填空限时专项练习”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-012",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "study-method",
+      "subjects": [
+        "数学"
+      ],
+      "title": "每天一道题讲给同学听",
+      "problem": "自己做题觉得懂了，但换个问法就不会。",
+      "context": {
+        "stage": "高二",
+        "baseline": "数学中上",
+        "goal": "加深对解法的理解",
+        "constraints": [
+          "与同桌互相配合"
+        ]
+      },
+      "steps": [
+        "和同桌约定每天各挑一道当天觉得有价值的题",
+        "用五分钟给对方讲清思路：为什么想到这样做",
+        "对方提问讲不清的地方，就是自己没真正理解的部分"
+      ],
+      "rationale": "讲解迫使自己把隐含的思路说清楚，属于主动回忆和深度加工。",
+      "observed_outcome": "两人数学成绩都有提升，讲题也成了课间放松的方式。",
+      "limitations": [
+        "需要找到愿意配合、节奏相近的同伴",
+        "不要占用对方太多时间"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“每天一道题讲给同学听”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-013",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "study-method",
+      "subjects": [
+        "数学"
+      ],
+      "title": "文科数学先保基础题全对",
+      "problem": "数学成绩不稳定，有时简单题也丢分。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "数学九十分上下波动",
+        "goal": "稳定在一百一十分以上",
+        "constraints": []
+      },
+      "steps": [
+        "分析试卷，把丢分分为基础题、中档题、难题三类",
+        "先集中解决基础题失分：每天一组基础小题，追求全对",
+        "基础稳定后再每周练两道中档大题",
+        "难题最后一问不强求，留时间检查前面"
+      ],
+      "rationale": "分数结构上基础和中档题占大部分，先拿稳再求高。",
+      "observed_outcome": "高三下数学稳定在一百一十到一百二十分。",
+      "limitations": [
+        "目标更高的同学需要在后期补强压轴题"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“文科数学先保基础题全对”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-008"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-014",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "study-method",
+      "subjects": [
+        "英语"
+      ],
+      "title": "单词在阅读语境中复习",
+      "problem": "背单词背了忘，单纯刷词表效率很低。",
+      "context": {
+        "stage": "高二",
+        "baseline": "英语一百分左右，词汇量是主要短板",
+        "goal": "提高词汇量和阅读速度",
+        "constraints": [
+          "每天英语自主时间约三十分钟"
+        ]
+      },
+      "steps": [
+        "每天用十五分钟背考纲词，使用简单的间隔复习（当天、第二天、第四天、一周后）",
+        "另外十五分钟读一篇难度适中的阅读，把生词画出来，在句子里猜意思再查",
+        "把阅读中的生词连同原句抄在小本上，复习时看句子回忆意思"
+      ],
+      "rationale": "语境能给单词提供线索，间隔复习对抗遗忘曲线。",
+      "observed_outcome": "半年后英语提升到一百二十分左右，阅读速度明显加快。",
+      "limitations": [
+        "前期见效慢，要坚持至少两个月才有感觉"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“单词在阅读语境中复习”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-015",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "study-method",
+      "subjects": [
+        "英语"
+      ],
+      "title": "读后续写先模仿再创作",
+      "problem": "读后续写不知道怎么写，情节平淡、语言单调。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "续写分数偏低",
+        "goal": "写出情节合理、语言生动的续写",
+        "constraints": []
+      },
+      "steps": [
+        "收集优秀范文，把动作、心理、环境描写的好句分类摘抄",
+        "每周一篇续写，先列情节大纲，确保与原文伏笔呼应",
+        "写完后对照范文替换掉两三个平淡表达"
+      ],
+      "rationale": "先模仿再内化，比凭空想象更快提升表达。",
+      "observed_outcome": "续写分数提高约四分。",
+      "limitations": [
+        "摘抄的句子要适合情节，生搬硬套反而扣分"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“读后续写先模仿再创作”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-016",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "study-method",
+      "subjects": [
+        "英语"
+      ],
+      "title": "听力每天十分钟精听",
+      "problem": "听力经常错四五道，影响总分。",
+      "context": {
+        "stage": "高一到高二",
+        "baseline": "听力不稳定",
+        "goal": "听力基本稳定在少错一两题",
+        "constraints": []
+      },
+      "steps": [
+        "每天十分钟，选一段真题听力材料",
+        "第一遍做题，第二遍对照原文听，标出没听出的词",
+        "第三遍跟读模仿语调",
+        "积累听力中常见的同义替换"
+      ],
+      "rationale": "精听能找到具体听不懂的原因（连读、生词、语速），比泛听更有针对性。",
+      "observed_outcome": "两个月后听力稳定在错一两题。",
+      "limitations": [
+        "需要坚持；中断几周后会有所回落"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“听力每天十分钟精听”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-017",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "study-method",
+      "subjects": [
+        "英语"
+      ],
+      "title": "语法填空按“有无提示词”分类突破",
+      "problem": "语法填空错误率高，不知道从哪里下手。",
+      "context": {
+        "stage": "高二",
+        "baseline": "语法填空常错三四个",
+        "goal": "降低错误率",
+        "constraints": []
+      },
+      "steps": [
+        "把题目分为有提示词和无提示词两类",
+        "有提示词的先判断词性和句子成分，再考虑时态、语态、非谓语",
+        "无提示词的重点考虑冠词、介词、连词、代词",
+        "每次错题标注属于哪一类规则"
+      ],
+      "rationale": "分类后每道题都有明确的判断流程，减少凭语感乱填。",
+      "observed_outcome": "语法填空稳定在错一个以内。",
+      "limitations": [
+        "需要先有基本的语法知识框架"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“语法填空按“有无提示词”分类突破”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-018",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "study-method",
+      "subjects": [
+        "英语"
+      ],
+      "title": "作文积累万能句不如积累话题词块",
+      "problem": "英语作文用了很多“高级句型”但分数没有提高。",
+      "context": {
+        "stage": "高三",
+        "baseline": "作文表达生硬",
+        "goal": "让作文自然流畅",
+        "constraints": []
+      },
+      "steps": [
+        "按常见话题（校园活动、环保、传统文化、志愿服务）整理词块和搭配",
+        "每次写作前先回忆该话题的词块",
+        "请英语老师面批几次，重点改不自然的表达"
+      ],
+      "rationale": "地道搭配比生硬的高级句型更能体现语言水平。",
+      "observed_outcome": "作文得分更稳定，老师评价语言更自然。",
+      "limitations": [
+        "这是个人体会，不同阅卷标准可能有差异"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“作文积累万能句不如积累话题词块”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-019",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "study-method",
+      "subjects": [
+        "物理"
+      ],
+      "title": "受力分析先画图再列式",
+      "problem": "力学题直接列方程，经常漏力或方向搞错。",
+      "context": {
+        "stage": "高一",
+        "baseline": "物理入门阶段，受力题错误多",
+        "goal": "建立规范的解题习惯",
+        "constraints": []
+      },
+      "steps": [
+        "每道力学题先画隔离体图，按“重力—弹力—摩擦力—其他力”顺序标出",
+        "规定正方向后再列方程",
+        "做完检查各力是否都有施力物体"
+      ],
+      "rationale": "按固定顺序分析能避免遗漏，画图让抽象关系可视化。",
+      "observed_outcome": "高一下学期力学题正确率明显提高。",
+      "limitations": [
+        "复杂多物体问题还需要整体法和隔离法配合"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“受力分析先画图再列式”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-020",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "study-method",
+      "subjects": [
+        "物理"
+      ],
+      "title": "物理模型归类整理",
+      "problem": "题目看起来都不一样，做多了也不知道共同点。",
+      "context": {
+        "stage": "高二",
+        "baseline": "物理七十分左右（满分一百）",
+        "goal": "能快速识别题目模型",
+        "constraints": []
+      },
+      "steps": [
+        "把做过的题按模型归类：板块模型、传送带、弹簧、带电粒子在磁场中运动等",
+        "每个模型写一页：适用条件、典型过程、关键方程、易错点",
+        "新题做完后判断属于哪个模型，补充到对应页"
+      ],
+      "rationale": "高考物理题大多是基本模型的组合，识别模型就找到了切入点。",
+      "observed_outcome": "高三物理稳定在八十五分以上。",
+      "limitations": [
+        "新情境题需要在模型基础上灵活迁移，不能死套"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“物理模型归类整理”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-019"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-021",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "study-method",
+      "subjects": [
+        "物理"
+      ],
+      "title": "实验题回到课本实验原理",
+      "problem": "实验题总丢分，尤其是误差分析和设计类问题。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "实验题得分率约五成",
+        "goal": "提高实验题得分",
+        "constraints": []
+      },
+      "steps": [
+        "把课本里每个学生实验整理成表：目的、原理、器材、步骤、数据处理、误差来源",
+        "电学实验重点理解电路选择（内接外接、分压限流）的判断依据",
+        "做实验题时先问自己“这个实验在测什么、依据什么公式”"
+      ],
+      "rationale": "创新实验题本质是课本实验原理的变形。",
+      "observed_outcome": "实验题得分率提高到八成左右。",
+      "limitations": [
+        "有条件的话亲手做实验印象更深"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“实验题回到课本实验原理”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-022",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "study-method",
+      "subjects": [
+        "化学"
+      ],
+      "title": "化学方程式按反应类型串联记忆",
+      "problem": "方程式太多太散，记不住也写不对配平。",
+      "context": {
+        "stage": "高一",
+        "baseline": "化学方程式默写错误多",
+        "goal": "系统掌握常见方程式",
+        "constraints": []
+      },
+      "steps": [
+        "以元素为线索画转化关系图，例如钠及其化合物、铁及其化合物",
+        "每条箭头旁写上反应条件和方程式",
+        "每天睡前用五分钟看一张图，隔天默写"
+      ],
+      "rationale": "知识网络化后，每个方程式都有上下文，记忆负担降低。",
+      "observed_outcome": "方程式书写正确率大幅提高，推断题也更有思路。",
+      "limitations": [
+        "有机化学部分需要另外按官能团整理"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“化学方程式按反应类型串联记忆”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-023",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "study-method",
+      "subjects": [
+        "化学"
+      ],
+      "title": "化学选择题易错点清单",
+      "problem": "化学选择题总在阿伏加德罗常数、离子共存等题上失分。",
+      "context": {
+        "stage": "高三上",
+        "baseline": "选择题常错一到两道",
+        "goal": "选择题少失分",
+        "constraints": []
+      },
+      "steps": [
+        "把选择题高频考点列成清单：阿伏加德罗常数陷阱、离子共存、电化学、平衡移动等",
+        "每个考点下记录自己掉过的坑",
+        "每次考前花十分钟过一遍清单"
+      ],
+      "rationale": "选择题陷阱重复出现，清单化后更容易识别。",
+      "observed_outcome": "化学选择题稳定在错一道以内。",
+      "limitations": [
+        "清单要随做题持续更新"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“化学选择题易错点清单”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-022"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-024",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "study-method",
+      "subjects": [
+        "化学"
+      ],
+      "title": "工业流程题先看问题再读流程",
+      "problem": "工业流程题信息量大，读完流程图已花很多时间。",
+      "context": {
+        "stage": "高三",
+        "baseline": "流程题答题慢",
+        "goal": "提高流程题效率",
+        "constraints": []
+      },
+      "steps": [
+        "先快速浏览题干目的和产品是什么",
+        "再看各小问，带着问题回流程图找相关步骤",
+        "不需要每一步都看懂，很多步骤与问题无关"
+      ],
+      "rationale": "带着问题读能过滤无关信息，节约时间。",
+      "observed_outcome": "流程题用时缩短，正确率不降。",
+      "limitations": [
+        "基础知识（除杂、分离方法）仍需熟练"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“工业流程题先看问题再读流程”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-025",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "study-method",
+      "subjects": [
+        "生物"
+      ],
+      "title": "生物课本精读并自制填空",
+      "problem": "生物答题语言不规范，经常“意思对但没分”。",
+      "context": {
+        "stage": "高二",
+        "baseline": "生物中等",
+        "goal": "答题用语规范",
+        "constraints": []
+      },
+      "steps": [
+        "精读课本，把重要概念句改写成填空题（遮住关键词）",
+        "每周自测一次填空，错的回课本找原句",
+        "答简答题尽量使用课本术语"
+      ],
+      "rationale": "生物评分重视课本表述，熟悉原句才能写出采分点。",
+      "observed_outcome": "简答题得分率提升明显。",
+      "limitations": [
+        "填空制作初期较耗时，可与同学分章节合作"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“生物课本精读并自制填空”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-026",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "study-method",
+      "subjects": [
+        "生物"
+      ],
+      "title": "遗传题按固定步骤推导",
+      "problem": "遗传题推不出来或者概率算错。",
+      "context": {
+        "stage": "高二",
+        "baseline": "遗传题失分多",
+        "goal": "掌握遗传题通用解法",
+        "constraints": []
+      },
+      "steps": [
+        "先判断显隐性和基因位置（常染色体还是性染色体）",
+        "写出亲代可能的基因型，再用分离定律逐对分析",
+        "多对基因时先拆开算再相乘",
+        "最后检查题目问的是哪一个群体的概率"
+      ],
+      "rationale": "拆分法降低思维负担，最后一步检查对应题目问法能避免概率范围错误。",
+      "observed_outcome": "遗传大题基本能拿到大部分分数。",
+      "limitations": [
+        "特殊情况（致死、不完全显性）需单独练习"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“遗传题按固定步骤推导”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-027",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "study-method",
+      "subjects": [
+        "历史"
+      ],
+      "title": "历史时间轴与专题双线复习",
+      "problem": "历史知识点多，时间顺序混乱，大题不会联系。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "历史中上",
+        "goal": "形成清晰的时空框架",
+        "constraints": []
+      },
+      "steps": [
+        "做一张贯穿中外历史的大时间轴，标出关键节点",
+        "另外按专题（政治制度、经济、思想文化、对外关系）梳理演变",
+        "做题时先定位时空，再联系专题背景"
+      ],
+      "rationale": "时间线负责定位，专题负责深度，两条线交叉能应对综合题。",
+      "observed_outcome": "材料题分析更有条理，历史成绩稳定在前列。",
+      "limitations": [
+        "初期整理工作量较大，可以分学期逐步完成"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“历史时间轴与专题双线复习”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-028",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "study-method",
+      "subjects": [
+        "历史"
+      ],
+      "title": "历史材料题“读材料—找关键词—联教材”",
+      "problem": "材料题答案总是脱离材料或者只抄材料。",
+      "context": {
+        "stage": "高二",
+        "baseline": "材料题得分率偏低",
+        "goal": "答出材料信息与教材观点的结合",
+        "constraints": []
+      },
+      "steps": [
+        "先读设问，明确是概括、原因、影响还是评价",
+        "读材料时圈出时间、主体、关键词",
+        "答案一半来自材料概括，一半来自教材知识联系",
+        "分点作答，每点一句话"
+      ],
+      "rationale": "材料题评分要求“论从史出”，材料和教材缺一不可。",
+      "observed_outcome": "材料题得分率提高到七成以上。",
+      "limitations": [
+        "开放性小论文题需要另外练习论证结构"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“历史材料题“读材料—找关键词—联教材””的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-027"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-029",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "study-method",
+      "subjects": [
+        "政治"
+      ],
+      "title": "政治主观题建立“原理—材料”对应表",
+      "problem": "政治主观题不知道用哪个原理，答得空泛。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "政治主观题得分不稳定",
+        "goal": "准确调用原理",
+        "constraints": []
+      },
+      "steps": [
+        "按模块整理原理清单，每条原理写上常见的材料“信号词”",
+        "做题时先在材料中找信号词，对应到原理",
+        "答案按“原理+材料分析”的格式写"
+      ],
+      "rationale": "原理与材料信号词对应，能快速定位知识点并避免空谈。",
+      "observed_outcome": "主观题得分更稳定。",
+      "limitations": [
+        "时政热点需要平时关注新闻补充材料理解"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“政治主观题建立“原理—材料”对应表”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-030",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "study-method",
+      "subjects": [
+        "政治"
+      ],
+      "title": "理科生选政治：每天十分钟过框架",
+      "problem": "理科思维习惯，政治知识点背了容易忘。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "政治中等",
+        "goal": "降低遗忘",
+        "constraints": [
+          "物理化学占用较多时间"
+        ]
+      },
+      "steps": [
+        "每天早读或睡前用十分钟看一章的知识框架图",
+        "每周用一张白纸默写一个模块的框架",
+        "做选择题错了就回到框架上定位"
+      ],
+      "rationale": "框架复习时间短但覆盖全，高频重复防止遗忘。",
+      "observed_outcome": "政治成绩稳步上升，不再成为短板。",
+      "limitations": [
+        "主观题仍需要专门练习答题规范"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“理科生选政治：每天十分钟过框架”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-031",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "study-method",
+      "subjects": [
+        "地理"
+      ],
+      "title": "地理图文结合，每天看一张地图",
+      "problem": "区域地理定位困难，看到图不知道是哪里。",
+      "context": {
+        "stage": "高一到高二",
+        "baseline": "区域定位弱",
+        "goal": "提高读图和定位能力",
+        "constraints": []
+      },
+      "steps": [
+        "床边或书桌贴一张中国地图和世界地图",
+        "每天花五分钟看地图，记住主要山脉、河流、经纬线",
+        "做题时先根据经纬度和轮廓定位，再分析自然和人文特征"
+      ],
+      "rationale": "地理以图为载体，定位是答题的第一步。",
+      "observed_outcome": "区域定位题几乎不再出错。",
+      "limitations": [
+        "定位只是第一步，原理分析仍需练习"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“地理图文结合，每天看一张地图”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-032",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "study-method",
+      "subjects": [
+        "地理"
+      ],
+      "title": "地理综合题用“要素分析”模板",
+      "problem": "地理大题答得零散，缺少逻辑。",
+      "context": {
+        "stage": "高二",
+        "baseline": "综合题得分偏低",
+        "goal": "答题全面且有条理",
+        "constraints": []
+      },
+      "steps": [
+        "自然地理从地形、气候、水文、植被、土壤五要素分析",
+        "人文地理从区位、市场、交通、政策、劳动力等角度分析",
+        "答题时先列要素，再结合材料选择相关的写"
+      ],
+      "rationale": "要素框架能防止遗漏，结合材料筛选能防止答非所问。",
+      "observed_outcome": "综合题得分提高约三到五分。",
+      "limitations": [
+        "模板只是检查清单，不能脱离材料机械罗列"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“地理综合题用“要素分析”模板”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-031"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-033",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "study-method",
+      "subjects": [],
+      "title": "主动回忆代替反复阅读",
+      "problem": "复习时反复看笔记，觉得都会，考试却想不起来。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "复习效率低",
+        "goal": "提高复习的真实效果",
+        "constraints": []
+      },
+      "steps": [
+        "复习一章前先合上书，在白纸上写出能回忆起的所有内容",
+        "再打开笔记对照，用另一种颜色补充遗漏的部分",
+        "遗漏的部分就是下次复习的重点"
+      ],
+      "rationale": "回忆的过程本身就是强化记忆，比被动阅读更有效。",
+      "observed_outcome": "复习时间没有增加，考试回忆准确度提高。",
+      "limitations": [
+        "开始时会比较吃力，容易产生挫败感，需要坚持一段时间"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“主动回忆代替反复阅读”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-034",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "study-method",
+      "subjects": [],
+      "title": "上课听讲优先，笔记只记老师强调的",
+      "problem": "上课忙着抄笔记，反而没跟上老师思路。",
+      "context": {
+        "stage": "高一",
+        "baseline": "笔记很全但理解不深",
+        "goal": "提高课堂效率",
+        "constraints": []
+      },
+      "steps": [
+        "课前花五分钟浏览要学的内容，标出不懂的地方",
+        "上课主要听思路，笔记只记老师强调的方法、易错点和课本上没有的内容",
+        "课后十分钟整理笔记，补全关键步骤"
+      ],
+      "rationale": "课堂是最高效的学习时间，理解比记录重要。",
+      "observed_outcome": "课后作业完成更快，很少需要回头问同学。",
+      "limitations": [
+        "对于语速很快的老师，可以课后借同学笔记补充"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“上课听讲优先，笔记只记老师强调的”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-035",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "study-method",
+      "subjects": [],
+      "title": "作业当作小测来做",
+      "problem": "作业边做边翻书，考试时却不会做。",
+      "context": {
+        "stage": "高一到高二",
+        "baseline": "作业正确率高，但考试成绩一般",
+        "goal": "让作业真实反映掌握情况",
+        "constraints": []
+      },
+      "steps": [
+        "做作业前先复习当天内容十分钟，然后合上书独立完成",
+        "不会的题先标记，做完后再查书或问同学",
+        "标记的题目进入错题本"
+      ],
+      "rationale": "独立完成才能暴露真实问题，作业才有诊断价值。",
+      "observed_outcome": "考试与作业表现差距缩小。",
+      "limitations": [
+        "作业量过大时需要和老师沟通，不必为了独立做而熬夜"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“作业当作小测来做”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-033"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-036",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "study-method",
+      "subjects": [],
+      "title": "每周一次“周复盘”",
+      "problem": "一周学下来感觉很忙，但不清楚自己到底掌握了什么。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "缺少反思",
+        "goal": "及时发现问题",
+        "constraints": [
+          "周日晚上约三十分钟"
+        ]
+      },
+      "steps": [
+        "周日晚上回顾本周各科学了什么、哪些还不会",
+        "列出下周要解决的三件事，不贪多",
+        "检查上周计划完成情况，未完成的分析原因"
+      ],
+      "rationale": "定期复盘能把问题及时消化，避免积压到考试前。",
+      "observed_outcome": "学习更有方向感，考前不再慌乱。",
+      "limitations": [
+        "复盘不宜过长，否则变成负担"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“每周一次“周复盘””的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-037",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "study-method",
+      "subjects": [],
+      "title": "试卷分析看失分结构而不只看总分",
+      "problem": "每次考完只关注总分和排名，情绪波动大，改进方向不清楚。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "成绩波动",
+        "goal": "找到可提升的具体方向",
+        "constraints": []
+      },
+      "steps": [
+        "把每科失分按知识点、题型、原因（不会/粗心/时间不够）分类",
+        "对比两三次考试，找出重复出现的失分点",
+        "下一阶段只针对一到两个重复失分点改进"
+      ],
+      "rationale": "总分受偶然因素影响大，失分结构更能反映稳定的问题。",
+      "observed_outcome": "改进更有针对性，心态也更平稳。",
+      "limitations": [
+        "需要保存好每次的试卷"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“试卷分析看失分结构而不只看总分”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-036"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-038",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "study-method",
+      "subjects": [],
+      "title": "竞赛经历中的“慢思考”迁移到高考",
+      "problem": "竞赛回归后急于刷题，反而不扎实。",
+      "context": {
+        "stage": "高二上",
+        "baseline": "竞赛退出后有落差感",
+        "goal": "把竞赛中的好习惯用到高考学习",
+        "constraints": []
+      },
+      "steps": [
+        "保留竞赛时“一道题想透”的习惯，每天挑一道题深挖多种解法",
+        "但控制时间，高考题以基础和中档题为主",
+        "把多解法的思考写在错题本旁边"
+      ],
+      "rationale": "深度思考能提高迁移能力，但需与高考题量节奏相匹配。",
+      "observed_outcome": "数学物理成绩回升到领先位置。",
+      "limitations": [
+        "没有竞赛背景的同学可以只借鉴“一题多解”的思路"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“竞赛经历中的“慢思考”迁移到高考”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-039",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "study-method",
+      "subjects": [],
+      "title": "问问题前先写下自己的思路",
+      "problem": "问老师问题时说不清卡在哪里，老师讲完也很快忘了。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "不太敢问问题",
+        "goal": "提高提问的效率",
+        "constraints": []
+      },
+      "steps": [
+        "问问题前在题目旁写下自己做到哪一步、卡在哪里",
+        "带着具体卡点去问，听完后在旁边写下关键提示",
+        "当晚自己再完整做一遍"
+      ],
+      "rationale": "带着思路提问能让老师对症解答，也减少提问的紧张感。",
+      "observed_outcome": "问问题变得自然，老师也更愿意花时间讲解。",
+      "limitations": [
+        "课间时间有限，复杂问题可以约老师答疑时间"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“问问题前先写下自己的思路”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-040",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "study-method",
+      "subjects": [],
+      "title": "用思维导图做章节小结",
+      "problem": "学完一章知识点零散，考试时难以调用。",
+      "context": {
+        "stage": "高一到高二",
+        "baseline": "知识点之间联系弱",
+        "goal": "建立知识结构",
+        "constraints": []
+      },
+      "steps": [
+        "每学完一章，用一张A4纸画思维导图，中心是章节主题",
+        "主干写核心概念，分支写细节和例子",
+        "尽量自己画，不照抄参考书上的导图"
+      ],
+      "rationale": "自己构建结构的过程就是理解的过程。",
+      "observed_outcome": "章节测试成绩提升，期末复习时间大大缩短。",
+      "limitations": [
+        "画图不要追求美观，重点是逻辑"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“用思维导图做章节小结”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-033"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-041",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "高一先适应节奏，不急于超前学习",
+      "problem": "刚上高一看到别人在超前学，担心自己落后。",
+      "context": {
+        "stage": "高一上",
+        "baseline": "初升高衔接期，课程难度突增",
+        "goal": "平稳过渡到高中阶段的学习",
+        "constraints": []
+      },
+      "steps": [
+        "前两个月重点跟上课堂进度，保证每天作业独立完成",
+        "把初高中衔接的薄弱点（如数学的函数、物理的矢量）补齐",
+        "适应后再根据自己情况决定是否预习"
+      ],
+      "rationale": "基础打牢比盲目超前更重要，超前学容易一知半解。",
+      "observed_outcome": "高一期中后成绩逐步上升，没有出现明显断层。",
+      "limitations": [
+        "学有余力的同学可以适当预习，但不应牺牲睡眠"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“高一先适应节奏，不急于超前学习”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-042",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "高二是拉开差距的关键期",
+      "problem": "高二新课多、难度大，容易松懈也容易掉队。",
+      "context": {
+        "stage": "高二",
+        "baseline": "高一成绩中上",
+        "goal": "在高二保持和提升",
+        "constraints": []
+      },
+      "steps": [
+        "高二上学期把选科后的三科作为重点，每科每周安排固定自主时间",
+        "每月检查一次各科薄弱章节，及时补",
+        "保持高一的作息和运动习惯，不因学业加重而压缩睡眠"
+      ],
+      "rationale": "高二内容在高考中占比大，高二掌握得好高三复习轻松。",
+      "observed_outcome": "高二期末成绩进入年级前列。",
+      "limitations": [
+        "每个人的关键期不同，不必过度焦虑"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“高二是拉开差距的关键期”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-043",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "高三一轮复习跟紧老师节奏",
+      "problem": "一轮复习时想自己另起炉灶，结果和课堂进度冲突。",
+      "context": {
+        "stage": "高三上",
+        "baseline": "自主学习能力较强",
+        "goal": "高效完成一轮复习",
+        "constraints": []
+      },
+      "steps": [
+        "一轮复习以课堂为主线，老师复习到哪章就重点攻哪章",
+        "自主时间用来补自己在该章的漏洞，而不是另做一套",
+        "每章结束做一次小测检验"
+      ],
+      "rationale": "老师的一轮复习经过系统设计，跟紧可以节省规划成本。",
+      "observed_outcome": "一轮复习结束时基础知识点基本无漏洞。",
+      "limitations": [
+        "如果课堂进度明显不适合自己，应与老师沟通而非完全脱离"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“高三一轮复习跟紧老师节奏”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-044",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "高三二轮按专题查漏补缺",
+      "problem": "二轮复习不知道该做什么，感觉在重复一轮。",
+      "context": {
+        "stage": "高三下",
+        "baseline": "一轮完成，成绩稳定",
+        "goal": "二轮实现突破",
+        "constraints": []
+      },
+      "steps": [
+        "根据一轮的错题和考试失分，列出每科三到五个薄弱专题",
+        "每周集中攻克一个专题，做精选题",
+        "专题结束后用一套综合卷检验"
+      ],
+      "rationale": "二轮的价值在于针对性，而非全面重复。",
+      "observed_outcome": "高三下学期模考成绩提升约二十分。",
+      "limitations": [
+        "薄弱专题判断要基于数据，不能凭感觉"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“高三二轮按专题查漏补缺”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-043"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-045",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "考前一个月以回归和保持为主",
+      "problem": "考前一个月想多做难题，结果越做越没信心。",
+      "context": {
+        "stage": "高三下",
+        "baseline": "成绩稳定",
+        "goal": "保持状态迎接高考",
+        "constraints": []
+      },
+      "steps": [
+        "每天做适量的基础题保持手感，不再追求难题",
+        "回归课本和错题本",
+        "按高考时间安排模拟作息，确保那个时间段头脑清醒"
+      ],
+      "rationale": "最后阶段提分空间有限，保持状态和信心更重要。",
+      "observed_outcome": "高考发挥稳定，成绩略高于模考平均。",
+      "limitations": [
+        "个别薄弱点仍可适度补强，但不要大幅改变方法"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“考前一个月以回归和保持为主”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-046",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "制定计划时留出空白时间",
+      "problem": "每天计划排满，一旦有突发情况就全盘崩掉。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "计划完成率低",
+        "goal": "提高计划可执行性",
+        "constraints": []
+      },
+      "steps": [
+        "每天计划只排满约七成时间",
+        "剩余三成作为缓冲，用于处理临时作业或消化当天难点",
+        "如果当天全部完成，缓冲时间可自由安排阅读或休息"
+      ],
+      "rationale": "现实中总有不可预料的事，留白让计划更有弹性。",
+      "observed_outcome": "计划完成率从约一半提高到八成以上，心情也更轻松。",
+      "limitations": [
+        "缓冲时间不应被娱乐完全占用"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“制定计划时留出空白时间”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-047",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "按周制定计划而非按天",
+      "problem": "每天的计划太细，总在调整计划上花时间。",
+      "context": {
+        "stage": "高二",
+        "baseline": "计划繁琐",
+        "goal": "减少规划成本",
+        "constraints": []
+      },
+      "steps": [
+        "周日晚上列出本周各科要完成的任务清单",
+        "每天根据当天作业量从清单中挑选任务",
+        "周末检查完成情况"
+      ],
+      "rationale": "以周为单位可以平衡不同日子的作业量差异。",
+      "observed_outcome": "规划时间缩短，任务完成更灵活。",
+      "limitations": [
+        "需要一定的自律，避免把任务都拖到周末"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“按周制定计划而非按天”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-046"
+        },
+        {
+          "type": "supports",
+          "experience_id": "experience-036"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-048",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "寒暑假三分学习三分休整",
+      "problem": "寒暑假要么完全放松，要么排满补习，开学状态都不好。",
+      "context": {
+        "stage": "高一、高二寒暑假",
+        "baseline": "假期安排两极化",
+        "goal": "假期既能休息又能巩固",
+        "constraints": []
+      },
+      "steps": [
+        "假期前列出想补的两三个薄弱章节，不贪多",
+        "每天上午学习约三小时，下午阅读或运动，晚上自由安排",
+        "假期最后一周逐步调回上学作息"
+      ],
+      "rationale": "假期是调整身心和补短板的好机会，均衡安排更可持续。",
+      "observed_outcome": "开学时能较快进入状态，薄弱章节也有明显改善。",
+      "limitations": [
+        "高三寒假时间短，需要更紧凑的安排"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“寒暑假三分学习三分休整”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-049",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "study-planning",
+      "subjects": [
+        "英语"
+      ],
+      "title": "短板科目制定半年提升计划",
+      "problem": "英语长期拖后腿，总想着以后再补。",
+      "context": {
+        "stage": "高二",
+        "baseline": "英语约一百分",
+        "goal": "半年内提升到一百二十分",
+        "constraints": []
+      },
+      "steps": [
+        "分析英语失分：词汇和阅读占主要部分",
+        "前三个月主攻词汇和阅读，每天三十分钟",
+        "后三个月加入写作和语法专项",
+        "每月一次模拟测试对照进度"
+      ],
+      "rationale": "短板提分空间大，分阶段计划能避免一次铺太开。",
+      "observed_outcome": "半年后英语达到一百二十分左右。",
+      "limitations": [
+        "提升初期可能没有明显变化，需要耐心"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“短板科目制定半年提升计划”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-014"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-050",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "竞赛与高考的取舍",
+      "problem": "高一参加竞赛，到高二发现精力不够兼顾。",
+      "context": {
+        "stage": "高二上",
+        "baseline": "竞赛成绩未达到预期",
+        "goal": "做出合理选择",
+        "constraints": []
+      },
+      "steps": [
+        "列出继续竞赛和回归高考各自的收益与代价",
+        "和竞赛教练、班主任、家人分别沟通",
+        "决定回归后，制定三个月的补课计划，先补落下的科目"
+      ],
+      "rationale": "决定前多方沟通能看清自己的实际情况，避免冲动或拖延。",
+      "observed_outcome": "回归高考后三个月内成绩回到年级前列。",
+      "limitations": [
+        "竞赛实力很强的同学可能有不同选择，需个人权衡"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“竞赛与高考的取舍”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [
+        "回归后的补课计划具体每天投入了多少时间？"
+      ],
+      "relations": [],
+      "review": {
+        "status": "draft",
+        "reviewed_at": null
+      }
+    },
+    {
+      "id": "experience-051",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "社团活动与学习的平衡",
+      "problem": "担任社团负责人，担心影响成绩。",
+      "context": {
+        "stage": "高一到高二",
+        "baseline": "社团活动较多",
+        "goal": "活动与学习两不误",
+        "constraints": []
+      },
+      "steps": [
+        "和社团成员分工，不事事亲力亲为",
+        "活动集中在周末或特定时段，平时晚自习专注学习",
+        "考试前两周暂停社团事务"
+      ],
+      "rationale": "高效分工和时间边界让两者都能兼顾。",
+      "observed_outcome": "社团活动顺利开展，成绩保持在年级前列。",
+      "limitations": [
+        "高三后应逐步交接社团工作"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“社团活动与学习的平衡”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-052",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "目标分解为阶段小目标",
+      "problem": "高考目标太远，日常学习没有动力。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "目标模糊",
+        "goal": "让目标可执行",
+        "constraints": []
+      },
+      "steps": [
+        "确定一个大致的高考目标（如某一类院校）",
+        "倒推出每次月考或期中期末的目标分数段",
+        "每个阶段目标再分解为每科需要提升的具体内容"
+      ],
+      "rationale": "阶段目标让进步可见，增强动力。",
+      "observed_outcome": "每次考试都有明确的改进方向。",
+      "limitations": [
+        "目标要切合实际，不宜定得过高造成压力"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“目标分解为阶段小目标”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-053",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "考试后一周内完成订正",
+      "problem": "试卷发下来就放一边，下次考试同样的题又错。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "订正拖延",
+        "goal": "及时消化考试问题",
+        "constraints": []
+      },
+      "steps": [
+        "试卷发下来当天先订正会的错题",
+        "一周内弄懂不会的题，必要时问老师",
+        "订正后把典型题放入错题本"
+      ],
+      "rationale": "及时订正时记忆最新鲜，效果最好。",
+      "observed_outcome": "同类题重复错误减少。",
+      "limitations": [
+        "考试密集时可以只订正最重要的题"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“考试后一周内完成订正”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-007"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-054",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "文科生的记忆任务分配到早晚",
+      "problem": "需要背的内容多，集中背效率很低。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "背诵任务重",
+        "goal": "高效完成记忆任务",
+        "constraints": []
+      },
+      "steps": [
+        "早读背新内容，睡前十分钟回顾当天背的",
+        "第二天早读先花五分钟复习前一天的",
+        "周末做一次整体回顾"
+      ],
+      "rationale": "利用早晚的记忆黄金时间，配合间隔复习效果好。",
+      "observed_outcome": "背诵效率明显提高，历史政治记忆性题目很少失分。",
+      "limitations": [
+        "每个人的记忆节律不同，可以自行调整"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“文科生的记忆任务分配到早晚”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-055",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "选科后重新调整学习时间分配",
+      "problem": "选科后仍按原来平均分配时间，选考科目跟不上。",
+      "context": {
+        "stage": "高一下",
+        "baseline": "选科刚确定",
+        "goal": "合理分配学习时间",
+        "constraints": []
+      },
+      "steps": [
+        "统计每科每周实际投入的自主学习时间",
+        "按照分值和薄弱程度重新分配：语数英保持稳定，选考科目根据需要加时",
+        "每月根据成绩变化微调"
+      ],
+      "rationale": "时间分配应与目标和短板匹配。",
+      "observed_outcome": "选考科目成绩提升，主科不掉队。",
+      "limitations": [
+        "分配不宜频繁调整，至少保持一个月观察效果"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“选科后重新调整学习时间分配”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-056",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "保证每天七小时以上睡眠",
+      "problem": "看到同学熬夜学习，担心自己睡得多会落后。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "曾尝试晚睡，白天上课犯困",
+        "goal": "保证精力充沛",
+        "constraints": []
+      },
+      "steps": [
+        "固定晚上十一点前上床，早上六点半左右起床",
+        "睡前半小时不看手机，可以看看闲书",
+        "午休二十分钟左右，不超过半小时"
+      ],
+      "rationale": "睡眠充足才能保证白天听课效率，熬夜得不偿失。",
+      "observed_outcome": "白天精力好，课堂效率高，成绩反而更稳定。",
+      "limitations": [
+        "不同学校作息不同，住校生需按学校规定调整"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“保证每天七小时以上睡眠”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-057",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "通勤时间听英语和回顾知识",
+      "problem": "走读每天通勤近一个半小时，感觉浪费时间。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "走读，单程约四十分钟",
+        "goal": "利用通勤时间",
+        "constraints": [
+          "在公交车上不方便看书"
+        ]
+      },
+      "steps": [
+        "上学路上听英语听力或课文音频",
+        "放学路上在脑子里回顾当天各科学了什么",
+        "疲惫时就闭目休息，不勉强"
+      ],
+      "rationale": "通勤时间适合低强度的听和回忆任务。",
+      "observed_outcome": "每天额外获得约半小时有效学习时间，英语听力提升。",
+      "limitations": [
+        "乘车安全第一，步行时不要戴耳机"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“通勤时间听英语和回顾知识”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-058",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "晚自习前先列任务清单",
+      "problem": "晚自习常常不知道先做什么，时间浪费在切换上。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "晚自习效率低",
+        "goal": "提高晚自习效率",
+        "constraints": []
+      },
+      "steps": [
+        "晚自习开始前用两分钟列出当晚要做的作业和复习任务",
+        "按截止时间和难度排序，先做必须完成的",
+        "每完成一项就划掉"
+      ],
+      "rationale": "清单减少决策负担，划掉任务带来成就感。",
+      "observed_outcome": "晚自习能完成作业并有余力复习。",
+      "limitations": [
+        "清单不要写得太细，否则反而耗时"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“晚自习前先列任务清单”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-059",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "番茄钟式专注四十分钟",
+      "problem": "学习时容易分心，坐一晚上效率不高。",
+      "context": {
+        "stage": "高二",
+        "baseline": "专注力不足",
+        "goal": "提高专注时长",
+        "constraints": []
+      },
+      "steps": [
+        "学习四十分钟后休息五到十分钟",
+        "休息时站起来走动、喝水，不看手机",
+        "每个专注时段只做一件事"
+      ],
+      "rationale": "适当休息能保持注意力，与课堂时长接近也容易适应。",
+      "observed_outcome": "晚自习的有效学习时间明显增加。",
+      "limitations": [
+        "学校统一的晚自习不一定能自由休息，可以在课间调整"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“番茄钟式专注四十分钟”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-058"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-060",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "手机交给家长统一保管",
+      "problem": "在家学习时总想看手机，一刷就是半小时。",
+      "context": {
+        "stage": "高二",
+        "baseline": "手机依赖",
+        "goal": "减少手机干扰",
+        "constraints": [
+          "需要用手机查资料或联系老师"
+        ]
+      },
+      "steps": [
+        "和家长约定学习时段把手机放在客厅",
+        "需要查资料时用电脑或者集中在固定时间用手机",
+        "周末留出一小时自由使用手机作为放松"
+      ],
+      "rationale": "物理隔离比靠意志力更有效，约定自由时间避免逆反。",
+      "observed_outcome": "在家学习效率明显提高，与家长关系也更融洽。",
+      "limitations": [
+        "需要家长配合，约定要双方都认可"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“手机交给家长统一保管”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-061",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "每天坚持运动三十分钟",
+      "problem": "学习压力大，觉得运动浪费时间。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "体能一般",
+        "goal": "保持身体健康和精力",
+        "constraints": []
+      },
+      "steps": [
+        "每天下午课后或晚饭前慢跑或打球三十分钟",
+        "高三也保持每周至少三次运动",
+        "运动后洗澡放松，再开始晚自习"
+      ],
+      "rationale": "运动能缓解压力、提高睡眠质量，长期看提高学习效率。",
+      "observed_outcome": "高三很少生病，体育测试也顺利通过。",
+      "limitations": [
+        "运动量要适度，避免过度疲劳或受伤"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“每天坚持运动三十分钟”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-062",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "住校生的周末规划",
+      "problem": "周末回家容易完全放松，或者被各种事情打断。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "住校，周末回家",
+        "goal": "周末既休息又有收获",
+        "constraints": []
+      },
+      "steps": [
+        "周六上午完成学校作业",
+        "周六下午和家人相处或运动",
+        "周日上午做一次本周复盘和薄弱点补习，下午返校"
+      ],
+      "rationale": "周末相对完整的时间适合做复盘和补短板。",
+      "observed_outcome": "周末返校时状态良好，作业也都完成。",
+      "limitations": [
+        "周末作业量大时可以灵活调整"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“住校生的周末规划”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-036"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-063",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "课间十分钟不刷题",
+      "problem": "课间想多做几道题，结果下一节课没精神。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "课间常在座位上学习",
+        "goal": "保持全天精力",
+        "constraints": []
+      },
+      "steps": [
+        "课间离开座位走动、喝水、上厕所",
+        "可以和同学聊聊天或者看看窗外",
+        "只有非常短的提问才在课间问老师"
+      ],
+      "rationale": "课间休息保证下一节课的注意力。",
+      "observed_outcome": "下午课堂状态明显改善。",
+      "limitations": [
+        "考前个别情况可以短暂利用课间看笔记"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“课间十分钟不刷题”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-056"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-064",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "午休时间固定，养成生物钟",
+      "problem": "中午有时午睡有时不睡，下午精神状态不稳定。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "午休不规律",
+        "goal": "下午保持清醒",
+        "constraints": []
+      },
+      "steps": [
+        "每天午饭后固定时间午睡二十分钟",
+        "睡不着也闭眼休息",
+        "起床后洗把脸，再看几分钟笔记进入学习状态"
+      ],
+      "rationale": "规律的午休有助于下午保持精力。",
+      "observed_outcome": "下午课很少犯困。",
+      "limitations": [
+        "午睡时间过长反而会更困"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“午休时间固定，养成生物钟”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-065",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "作业先易后难，难题限时",
+      "problem": "一道难题卡很久，结果其他作业做不完。",
+      "context": {
+        "stage": "高一到高二",
+        "baseline": "作业完成慢",
+        "goal": "提高作业效率",
+        "constraints": []
+      },
+      "steps": [
+        "先快速完成简单题",
+        "难题给自己十五分钟，想不出就标记",
+        "第二天问老师或同学"
+      ],
+      "rationale": "避免单题拖累整体进度，也能保证睡眠时间。",
+      "observed_outcome": "作业基本能在晚自习内完成。",
+      "limitations": [
+        "标记的难题一定要及时解决，不能堆积"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“作业先易后难，难题限时”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-066",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "高三也保留每周半天休息",
+      "problem": "高三感觉每一分钟都不能浪费，结果越来越疲惫。",
+      "context": {
+        "stage": "高三",
+        "baseline": "持续疲劳",
+        "goal": "保持可持续的学习状态",
+        "constraints": []
+      },
+      "steps": [
+        "每周日下午或晚上留出半天完全不学习",
+        "用来运动、和家人吃饭、看电影或睡觉",
+        "休息日不做任何学习相关的事"
+      ],
+      "rationale": "休息是为了更好地学习，持续高强度会导致效率下降。",
+      "observed_outcome": "疲劳感减轻，后半周效率不下降。",
+      "limitations": [
+        "学校安排的周末课程优先"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“高三也保留每周半天休息”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-061"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-067",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "考试周之前的时间规划",
+      "problem": "期中期末前复习时间不够，总觉得每科都没复习完。",
+      "context": {
+        "stage": "高一到高二",
+        "baseline": "考前复习混乱",
+        "goal": "考前有序复习",
+        "constraints": []
+      },
+      "steps": [
+        "考前两周列出每科复习内容清单",
+        "按照考试顺序和薄弱程度分配每天的复习科目",
+        "考前两天只看错题和笔记，不再做新题"
+      ],
+      "rationale": "提前规划避免临时抱佛脚，考前回归错题更有效。",
+      "observed_outcome": "期末考试成绩稳定，考前不再熬夜。",
+      "limitations": [
+        "平时积累更重要，考前规划只能锦上添花"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“考试周之前的时间规划”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-068",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "睡前不学新内容，只做轻回顾",
+      "problem": "睡前学难题，躺下后脑子停不下来，入睡困难。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "入睡困难",
+        "goal": "改善睡眠",
+        "constraints": []
+      },
+      "steps": [
+        "睡前半小时不做难题、不学新内容",
+        "可以翻看当天的笔记或者背几个单词",
+        "听些轻音乐或者看几页课外书"
+      ],
+      "rationale": "睡前低强度活动有助于放松入睡。",
+      "observed_outcome": "入睡时间缩短，睡眠质量提高。",
+      "limitations": [
+        "个人体质不同，效果因人而异"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“睡前不学新内容，只做轻回顾”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-056"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-069",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "节假日不报满补习班",
+      "problem": "家长想给报很多补习班，自己觉得负担太重。",
+      "context": {
+        "stage": "高一到高二",
+        "baseline": "补习班较多",
+        "goal": "合理安排假期",
+        "constraints": []
+      },
+      "steps": [
+        "和家长一起分析自己真正需要补的科目",
+        "只保留一个最需要的科目补习",
+        "其余时间自主复习和休息"
+      ],
+      "rationale": "补习班太多会挤占自主消化时间，效果反而下降。",
+      "observed_outcome": "减少补习班后自主学习效率提高，成绩没有下降。",
+      "limitations": [
+        "需要和家长充分沟通，说明自己的计划"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-023",
+          "source_type": "text",
+          "basis": "first-person",
+          "summary": "模拟文字分享：贡献者以亲身经历说明了“节假日不报满补习班”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-048"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-070",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "考试焦虑：把注意力放在“下一题”",
+      "problem": "考试时一遇到不会的题就紧张，影响后面发挥。",
+      "context": {
+        "stage": "高二",
+        "baseline": "考试焦虑明显，曾在月考中大幅失常",
+        "goal": "考试时保持平稳",
+        "constraints": []
+      },
+      "steps": [
+        "考前做几次深呼吸，告诉自己“会的都拿到就是好成绩”",
+        "遇到不会的题先跳过，专注于下一题",
+        "平时练习时也模拟这种跳题习惯"
+      ],
+      "rationale": "把注意力放在可控的事情上能减少焦虑。",
+      "observed_outcome": "考试失常次数明显减少，高三成绩趋于稳定。",
+      "limitations": [
+        "焦虑严重影响生活时，应及时寻求学校心理老师或专业帮助"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“考试焦虑：把注意力放在“下一题””的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-071",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "与父母沟通压力而不是独自承受",
+      "problem": "压力大时不愿意和父母说，怕他们担心或者批评。",
+      "context": {
+        "stage": "高二",
+        "baseline": "与家长沟通少",
+        "goal": "获得家庭支持",
+        "constraints": []
+      },
+      "steps": [
+        "选一个轻松的时间（如周末散步）和父母聊自己的压力",
+        "告诉父母自己需要的是倾听和支持，而不是更多要求",
+        "约定考试后不立刻讨论分数，先吃顿饭"
+      ],
+      "rationale": "家人是重要的支持来源，明确自己的需求能减少误解。",
+      "observed_outcome": "父母更理解自己，家庭氛围更轻松。",
+      "limitations": [
+        "每个家庭情况不同，沟通方式要因人而异"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“与父母沟通压力而不是独自承受”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-070"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-072",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "只和过去的自己比较",
+      "problem": "总是和成绩更好的同学比，越比越沮丧。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "容易自我否定",
+        "goal": "建立稳定的自我评价",
+        "constraints": []
+      },
+      "steps": [
+        "每次考试后先看自己与上次相比哪些方面进步了",
+        "记录一个“进步本”，写下每周的小进步",
+        "把同学当作可以交流学习方法的伙伴，而不是对手"
+      ],
+      "rationale": "与自己比较关注的是可控的成长，更有利于保持动力。",
+      "observed_outcome": "心态更平和，学习动力更持久。",
+      "limitations": [
+        "适度的良性竞争也有激励作用"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“只和过去的自己比较”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-073",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "接受成绩波动是正常现象",
+      "problem": "一次考试成绩下滑就怀疑自己的方法不对。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "对成绩波动敏感",
+        "goal": "理性看待成绩",
+        "constraints": []
+      },
+      "steps": [
+        "看最近三到五次考试的趋势，而不是单次成绩",
+        "单次下滑时先分析是试卷难度、偶然失误还是真实问题",
+        "只有连续出现的问题才调整方法"
+      ],
+      "rationale": "考试成绩受多种因素影响，单次波动不代表方法失效。",
+      "observed_outcome": "不再因一次考试频繁改变学习方法，成绩逐步稳定上升。",
+      "limitations": [
+        "长期下滑需要认真反思"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“接受成绩波动是正常现象”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-072"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-074",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "竞赛失利后的心态调整",
+      "problem": "竞赛没拿到理想成绩，觉得之前的努力白费了。",
+      "context": {
+        "stage": "高二上",
+        "baseline": "竞赛失利，情绪低落",
+        "goal": "走出失落，重新出发",
+        "constraints": []
+      },
+      "steps": [
+        "给自己一周时间接受失落情绪，不强迫自己马上振作",
+        "写下参加竞赛收获的东西：思维能力、学习习惯、坚持",
+        "和教练、同学聊聊，发现很多人也有同样经历"
+      ],
+      "rationale": "承认情绪并看到收获，能把失败转化为经验。",
+      "observed_outcome": "一个月后完全恢复状态，高考学习更有底气。",
+      "limitations": [
+        "每个人的恢复时间不同，不必与他人比较"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“竞赛失利后的心态调整”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [
+        "这一周里具体做了哪些事来调节情绪？"
+      ],
+      "relations": [],
+      "review": {
+        "status": "draft",
+        "reviewed_at": null
+      }
+    },
+    {
+      "id": "experience-075",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "高三保留一项兴趣爱好",
+      "problem": "高三想放弃所有爱好专心学习，结果更焦虑。",
+      "context": {
+        "stage": "高三",
+        "baseline": "喜欢弹吉他",
+        "goal": "保持身心平衡",
+        "constraints": []
+      },
+      "steps": [
+        "每周保留一到两次、每次半小时弹吉他",
+        "把爱好作为学习后的奖励",
+        "考试前一周暂停，考完恢复"
+      ],
+      "rationale": "适度的兴趣爱好能调节情绪，避免高压下崩溃。",
+      "observed_outcome": "高三整体心态稳定，没有出现明显的倦怠。",
+      "limitations": [
+        "爱好时间要有节制，不能喧宾夺主"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“高三保留一项兴趣爱好”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-066"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-076",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "同学关系：互助而非内耗",
+      "problem": "班里竞争氛围浓，同学之间不愿分享。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "班级竞争氛围较重",
+        "goal": "建立良好的同学关系",
+        "constraints": []
+      },
+      "steps": [
+        "主动分享自己整理的笔记和方法",
+        "和几位同学组成学习小组，每周交流一次",
+        "遇到同学求助时尽量帮忙"
+      ],
+      "rationale": "互助能让大家共同进步，讲解也能帮助自己巩固。",
+      "observed_outcome": "学习小组成员成绩都有提高，高中生活也更愉快。",
+      "limitations": [
+        "小组交流时间要控制，避免变成闲聊"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“同学关系：互助而非内耗”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-012"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-077",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "把高考看作一段经历而非唯一出路",
+      "problem": "把高考看得太重，压力过大影响睡眠。",
+      "context": {
+        "stage": "高三",
+        "baseline": "压力大",
+        "goal": "减轻心理负担",
+        "constraints": []
+      },
+      "steps": [
+        "和学长学姐聊天，了解高考之后的多种发展路径",
+        "提醒自己高考是重要节点但不是终点",
+        "把注意力放在每天能做好的事情上"
+      ],
+      "rationale": "合理认识高考的意义能减少不必要的压力。",
+      "observed_outcome": "睡眠改善，备考状态更平稳。",
+      "limitations": [
+        "这种心态不代表不重视，而是理性重视"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“把高考看作一段经历而非唯一出路”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-078",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "长跑带来的耐心",
+      "problem": "学习中遇到瓶颈容易放弃。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "坚持长跑",
+        "goal": "培养持之以恒的心态",
+        "constraints": []
+      },
+      "steps": [
+        "每周跑步三次，每次三到五公里",
+        "把跑步中的“坚持过难受的阶段”迁移到学习中",
+        "遇到瓶颈期时提醒自己这是正常的平台期"
+      ],
+      "rationale": "运动中的坚持体验可以增强面对学习困难的耐心。",
+      "observed_outcome": "高二遇到成绩平台期时没有放弃，后来实现了突破。",
+      "limitations": [
+        "这是个人体会，迁移效果因人而异"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“长跑带来的耐心”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-061"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-079",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "考前一晚正常作息",
+      "problem": "高考前一晚想多看点书，又担心睡不好。",
+      "context": {
+        "stage": "高三考前",
+        "baseline": "考前容易紧张",
+        "goal": "保证考试时的状态",
+        "constraints": []
+      },
+      "steps": [
+        "考前一晚只翻看错题本和公式，不做新题",
+        "准备好考试用品后按平常时间睡觉",
+        "睡不着就躺着闭目休息，不看手机"
+      ],
+      "rationale": "保持平常节奏有利于发挥，闭目休息也能恢复精力。",
+      "observed_outcome": "高考期间睡眠尚可，考试状态良好。",
+      "limitations": [
+        "个别同学可能需要更长时间准备"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“考前一晚正常作息”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-045"
+        },
+        {
+          "type": "supports",
+          "experience_id": "experience-056"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-080",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "向心理老师求助不是“软弱”",
+      "problem": "觉得找心理老师很丢人，压力一直积累。",
+      "context": {
+        "stage": "高二",
+        "baseline": "持续焦虑",
+        "goal": "获得专业支持",
+        "constraints": []
+      },
+      "steps": [
+        "预约学校心理咨询室的时间",
+        "和心理老师聊自己的焦虑情况",
+        "学习简单的放松方法（如腹式呼吸、肌肉放松）"
+      ],
+      "rationale": "专业支持能帮助更有效地应对情绪问题。",
+      "observed_outcome": "焦虑情况缓解，学会了自我调节的方法。",
+      "limitations": [
+        "这是贡献者的个人经历，不同人适合的方式不同"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“向心理老师求助不是“软弱””的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-070"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-081",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "不与他人比较学习时长",
+      "problem": "看到别人学到很晚，觉得自己不够努力。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "容易被别人的学习时长影响",
+        "goal": "关注效率而非时长",
+        "constraints": []
+      },
+      "steps": [
+        "每天记录自己完成了哪些具体任务，而不是学了多久",
+        "保持自己的作息节奏",
+        "效率高时可以提前休息"
+      ],
+      "rationale": "学习效果取决于有效投入，而不是在座位上坐了多久。",
+      "observed_outcome": "保持健康作息的同时成绩稳步提高。",
+      "limitations": [
+        "效率不高时也要反思是否方法有问题"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-006",
+          "source_type": "chat-text",
+          "basis": "first-person",
+          "summary": "模拟文字分享：贡献者以亲身经历说明了“不与他人比较学习时长”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-056"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-082",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "同学的“考后不对答案”约定",
+      "problem": "考完一科就对答案，影响下一科的心情。",
+      "context": {
+        "stage": "高二到高三",
+        "baseline": "考后情绪受影响",
+        "goal": "保持考试期间的平稳情绪",
+        "constraints": []
+      },
+      "steps": [
+        "和身边同学约定考试期间不讨论答案",
+        "考完一科就去准备下一科",
+        "所有科目考完后再统一对答案"
+      ],
+      "rationale": "避免已完成科目的情绪影响后续科目。",
+      "observed_outcome": "考试期间情绪更稳定。",
+      "limitations": [
+        "这是贡献者转述的同学做法，自己也跟着执行过"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-021",
+          "source_type": "chat-text",
+          "basis": "second-hand",
+          "summary": "模拟文字分享：贡献者转述身边同学的做法说明了“同学的“考后不对答案”约定”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-083",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "subject-selection",
+      "subjects": [
+        "物理",
+        "化学",
+        "生物"
+      ],
+      "title": "选科以兴趣和优势为主，参考专业要求",
+      "problem": "高一下学期选科犹豫不决，担心选错。",
+      "context": {
+        "stage": "高一下",
+        "baseline": "物理和生物较有兴趣",
+        "goal": "做出适合自己的选科",
+        "constraints": []
+      },
+      "steps": [
+        "列出高一各科成绩和自己对各科的兴趣程度",
+        "查阅意向专业的选科要求，了解物理和化学对理工科专业的覆盖面",
+        "和老师、家长讨论，最终选择物理、化学、生物"
+      ],
+      "rationale": "兴趣和优势能保证学习动力，专业要求决定可选范围。",
+      "observed_outcome": "选科后学习动力充足，选考科目成绩稳定。",
+      "limitations": [
+        "选科要求以当年官方公布为准"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“选科以兴趣和优势为主，参考专业要求”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-084",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "subject-selection",
+      "subjects": [
+        "历史",
+        "政治",
+        "地理"
+      ],
+      "title": "文科选科不必担心“没出路”",
+      "problem": "选历史类担心专业选择受限。",
+      "context": {
+        "stage": "高一下",
+        "baseline": "历史和语文较强",
+        "goal": "选择最适合自己的科目",
+        "constraints": []
+      },
+      "steps": [
+        "查阅历史类可报考的专业范围，发现人文社科、法学、经济等都有很多选择",
+        "评估自己在物理和历史上的成绩差距与兴趣",
+        "选择历史、政治、地理"
+      ],
+      "rationale": "选择自己擅长和喜欢的科目，能在高考中获得更好的竞争力。",
+      "observed_outcome": "选考科目成绩突出，最终录取到心仪的人文社科专业。",
+      "limitations": [
+        "部分理工科专业确实要求物理，需提前了解"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“文科选科不必担心“没出路””的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-083"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-085",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "subject-selection",
+      "subjects": [
+        "物理",
+        "生物",
+        "地理"
+      ],
+      "title": "想学医时的选科考虑",
+      "problem": "想报医学类专业，但化学成绩一般。",
+      "context": {
+        "stage": "高一下",
+        "baseline": "物理生物较好，化学偏弱",
+        "goal": "选科与专业意向匹配",
+        "constraints": []
+      },
+      "steps": [
+        "查询目标院校医学类专业的选科要求",
+        "了解到部分院校医学专业要求物理和化学，部分只要求物理",
+        "权衡后选物理、生物、地理，并在志愿填报时筛选对应院校"
+      ],
+      "rationale": "选科影响专业范围，需提前了解目标院校具体要求。",
+      "observed_outcome": "最终录取到符合选科要求的医学相关专业。",
+      "limitations": [
+        "选择不选化学会减少一部分可报医学院校，需权衡"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“想学医时的选科考虑”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [
+        "当年具体是如何查询各院校选科要求的？"
+      ],
+      "relations": [],
+      "review": {
+        "status": "draft",
+        "reviewed_at": null
+      }
+    },
+    {
+      "id": "experience-086",
+      "revision": 1,
+      "contributor_id": "contributor-zhuying",
+      "topic": "subject-selection",
+      "subjects": [
+        "物理",
+        "化学",
+        "政治"
+      ],
+      "title": "物化政组合的考虑",
+      "problem": "物化之后第三科在生物和政治之间犹豫。",
+      "context": {
+        "stage": "高一下",
+        "baseline": "政治成绩比生物好",
+        "goal": "选择更有优势的科目",
+        "constraints": []
+      },
+      "steps": [
+        "比较生物和政治的成绩和学习投入",
+        "考虑政治记忆性内容多但自己能接受",
+        "最终选政治，平衡理科学习强度"
+      ],
+      "rationale": "选择相对有优势的科目能提高总分。",
+      "observed_outcome": "政治成绩稳定，选考总分不错。",
+      "limitations": [
+        "物化政组合的同学相对较少，需要适应走班"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-016",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“物化政组合的考虑”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-087",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "subject-selection",
+      "subjects": [
+        "物理",
+        "地理",
+        "政治"
+      ],
+      "title": "选科前参加学校的选科讲座和职业体验",
+      "problem": "对未来想学什么没有概念，不知如何选科。",
+      "context": {
+        "stage": "高一",
+        "baseline": "兴趣不明确",
+        "goal": "通过了解职业来辅助选科",
+        "constraints": []
+      },
+      "steps": [
+        "参加学校组织的选科讲座和生涯规划课",
+        "利用寒假体验一两个感兴趣的职业场景或与从业者聊天",
+        "结合成绩选择物理、地理、政治"
+      ],
+      "rationale": "了解职业能帮助明确方向，减少选科的盲目性。",
+      "observed_outcome": "选科后目标更清晰。",
+      "limitations": [
+        "职业体验的条件因人而异，可以通过访谈和资料替代"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“选科前参加学校的选科讲座和职业体验”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-088",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "subject-selection",
+      "subjects": [
+        "物理",
+        "化学",
+        "生物"
+      ],
+      "title": "选科时避免只跟风",
+      "problem": "身边很多同学都选物化生，担心自己不选会吃亏。",
+      "context": {
+        "stage": "高一下",
+        "baseline": "物化生成绩都不错",
+        "goal": "做出独立判断",
+        "constraints": []
+      },
+      "steps": [
+        "独立分析自己的成绩和兴趣",
+        "了解物化生组合的竞争情况",
+        "确认自己确实喜欢且擅长后才选择"
+      ],
+      "rationale": "选科应基于自身情况，而不是跟随大众。",
+      "observed_outcome": "选科后学习投入积极，没有后悔。",
+      "limitations": [
+        "这是个人选择过程，不代表物化生适合所有人"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“选科时避免只跟风”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "supports",
+          "experience_id": "experience-083"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-089",
+      "revision": 1,
+      "contributor_id": "contributor-chenxing",
+      "topic": "subject-selection",
+      "subjects": [
+        "历史",
+        "政治",
+        "生物"
+      ],
+      "title": "史政生组合的利弊",
+      "problem": "想选历史，但第三科在地理和生物之间犹豫。",
+      "context": {
+        "stage": "高一下",
+        "baseline": "生物成绩比地理好",
+        "goal": "选择合适的组合",
+        "constraints": []
+      },
+      "steps": [
+        "比较地理和生物的成绩与学习感受",
+        "考虑意向专业（师范类）的选科要求",
+        "选择史政生"
+      ],
+      "rationale": "选择成绩更好的科目，同时满足意向专业要求。",
+      "observed_outcome": "生物成绩稳定，录取到心仪的师范专业。",
+      "limitations": [
+        "史政生组合在部分学校可能需要走班"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-013",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“史政生组合的利弊”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [
+        "走班对日常作息有何影响？"
+      ],
+      "relations": [],
+      "review": {
+        "status": "draft",
+        "reviewed_at": null
+      }
+    },
+    {
+      "id": "experience-090",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "college-application",
+      "subjects": [],
+      "title": "志愿填报提前收集近三年数据",
+      "problem": "出分后才开始研究志愿，时间紧张，信息不全。",
+      "context": {
+        "stage": "高三下到出分后",
+        "baseline": "志愿填报经验不足",
+        "goal": "做出合理的志愿方案",
+        "constraints": []
+      },
+      "steps": [
+        "高考前就开始了解各院校的招生政策和专业设置",
+        "出分后根据省排名查阅近三年院校专业组的录取位次",
+        "用“冲、稳、保”的比例排列志愿，避免扎堆"
+      ],
+      "rationale": "提前准备能减少出分后的慌乱，多年数据比单年更可靠。",
+      "observed_outcome": "最终录取到稳的档次中较满意的院校专业。",
+      "limitations": [
+        "录取数据仅供参考，每年有波动；以官方发布信息为准"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“志愿填报提前收集近三年数据”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-091",
+      "revision": 1,
+      "contributor_id": "contributor-shancha",
+      "topic": "college-application",
+      "subjects": [],
+      "title": "关注院校专业组内的专业分布",
+      "problem": "只看院校名气，忽略了专业组里的专业是否都能接受。",
+      "context": {
+        "stage": "出分后",
+        "baseline": "对专业组规则不熟悉",
+        "goal": "避免被调剂到不想去的专业",
+        "constraints": []
+      },
+      "steps": [
+        "查阅每个专业组包含的全部专业",
+        "确认专业组内所有专业都能接受，才考虑服从调剂",
+        "对不能接受的专业组宁可不填"
+      ],
+      "rationale": "广东采用院校专业组模式，服从调剂只在组内进行。",
+      "observed_outcome": "录取专业在可接受范围内。",
+      "limitations": [
+        "规则以当年广东省教育考试院发布为准"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-022",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“关注院校专业组内的专业分布”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-090"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-092",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "college-application",
+      "subjects": [],
+      "title": "专业选择结合兴趣、能力与就业",
+      "problem": "不知道选什么专业，只听家长意见。",
+      "context": {
+        "stage": "出分后",
+        "baseline": "对专业了解少",
+        "goal": "选择适合自己的专业",
+        "constraints": []
+      },
+      "steps": [
+        "阅读意向专业的培养方案和课程设置",
+        "和在读的学长学姐交流专业学习的真实体验",
+        "综合兴趣、能力和就业前景做选择"
+      ],
+      "rationale": "了解专业内容才能判断是否适合自己。",
+      "observed_outcome": "入学后对专业比较满意。",
+      "limitations": [
+        "专业兴趣可能在大学阶段变化，部分学校有转专业机会"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“专业选择结合兴趣、能力与就业”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-093",
+      "revision": 1,
+      "contributor_id": "contributor-mumian",
+      "topic": "college-application",
+      "subjects": [],
+      "title": "城市因素在志愿中的权衡",
+      "problem": "在“好学校”和“好城市”之间纠结。",
+      "context": {
+        "stage": "出分后",
+        "baseline": "分数可选择的院校较多",
+        "goal": "做出综合权衡",
+        "constraints": []
+      },
+      "steps": [
+        "列出自己看重的因素：学校层次、专业、城市、离家距离",
+        "给每个因素打分并加权",
+        "和家人讨论后做决定"
+      ],
+      "rationale": "量化比较可以让选择更清晰。",
+      "observed_outcome": "最终选择了综合评分最高的院校。",
+      "limitations": [
+        "个人偏好差异大，权重需要自己确定"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-007",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“城市因素在志愿中的权衡”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-094",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "college-application",
+      "subjects": [],
+      "title": "不要轻信付费志愿填报服务的“保证”",
+      "problem": "家长想花高价请志愿填报机构，担心不靠谱。",
+      "context": {
+        "stage": "出分后",
+        "baseline": "家长对志愿填报焦虑",
+        "goal": "理性对待志愿填报服务",
+        "constraints": []
+      },
+      "steps": [
+        "优先使用官方发布的招生计划和往年录取数据",
+        "参加学校组织的志愿填报指导",
+        "对承诺“保证录取”的机构保持警惕"
+      ],
+      "rationale": "志愿填报的核心数据都是公开的，自己认真研究即可。",
+      "observed_outcome": "自己完成填报，录取结果符合预期。",
+      "limitations": [
+        "这不代表所有咨询服务都无价值，但需要理性辨别"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-005",
+          "source_type": "text",
+          "basis": "first-person",
+          "summary": "模拟文字分享：贡献者以亲身经历说明了“不要轻信付费志愿填报服务的“保证””的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-095",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "college-application",
+      "subjects": [],
+      "title": "提前了解强基计划和综合评价招生",
+      "problem": "不清楚除普通批外还有哪些升学途径。",
+      "context": {
+        "stage": "高三上",
+        "baseline": "成绩较好",
+        "goal": "了解多元升学途径",
+        "constraints": []
+      },
+      "steps": [
+        "高三上学期查阅强基计划和综合评价招生的政策",
+        "评估自己是否符合条件，以及与高考备考的时间冲突",
+        "决定是否报名，并合理安排准备时间"
+      ],
+      "rationale": "多元途径可能提供更多选择，但需评估投入。",
+      "observed_outcome": "报名了一所院校的综合评价招生，增加了一次机会。",
+      "limitations": [
+        "政策每年变化，以官方公布为准"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“提前了解强基计划和综合评价招生”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [
+        "综合评价的准备过程占用了多少高考备考时间？"
+      ],
+      "relations": [],
+      "review": {
+        "status": "draft",
+        "reviewed_at": null
+      }
+    },
+    {
+      "id": "experience-096",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "college-application",
+      "subjects": [],
+      "title": "志愿填报前与家人达成共识",
+      "problem": "家长和自己对志愿意见不同，产生矛盾。",
+      "context": {
+        "stage": "出分后",
+        "baseline": "与家长有分歧",
+        "goal": "达成一致",
+        "constraints": []
+      },
+      "steps": [
+        "分别列出各自看重的因素和理由",
+        "一起查阅资料，用数据和信息说话",
+        "最终尊重自己的意愿，同时听取家长关于城市和费用的建议"
+      ],
+      "rationale": "充分沟通能减少矛盾，也能让决定更周全。",
+      "observed_outcome": "家庭达成一致，填报过程顺利。",
+      "limitations": [
+        "沟通需要耐心，避免情绪化"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“志愿填报前与家人达成共识”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-090"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-097",
+      "revision": 1,
+      "contributor_id": "contributor-yunduo",
+      "topic": "study-method",
+      "subjects": [
+        "化学"
+      ],
+      "title": "有机化学按官能团整理性质与转化",
+      "problem": "有机推断题看到结构式就发懵，反应条件也常混淆。",
+      "context": {
+        "stage": "高二下",
+        "baseline": "无机部分已用转化图整理过，有机部分较乱",
+        "goal": "能根据官能团快速判断性质和反应",
+        "constraints": []
+      },
+      "steps": [
+        "按官能团（碳碳双键、羟基、醛基、羧基、酯基等）各做一页笔记",
+        "每页写出典型性质、反应类型、反应条件和一个代表方程式",
+        "画一张官能团之间相互转化的总图，推断题做完后在图上找对应路径"
+      ],
+      "rationale": "有机物的性质主要由官能团决定，按官能团整理比按物质整理更有通用性。",
+      "observed_outcome": "有机推断题能较快找到突破口，得分率明显提高。",
+      "limitations": [
+        "同分异构体书写需要另外专项练习"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-019",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“有机化学按官能团整理性质与转化”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-022"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-098",
+      "revision": 1,
+      "contributor_id": "contributor-haifeng",
+      "topic": "mindset",
+      "subjects": [],
+      "title": "高一住校初期的适应",
+      "problem": "刚开始住校想家，和室友不熟，晚上睡不好。",
+      "context": {
+        "stage": "高一上",
+        "baseline": "第一次住校",
+        "goal": "尽快适应集体生活",
+        "constraints": [
+          "每周只能周末回家"
+        ]
+      },
+      "steps": [
+        "和室友一起商量宿舍作息约定，例如熄灯后不聊天",
+        "每周固定一晚给家里打电话，其余时间专注校园生活",
+        "主动参加班级活动和体育活动，结识新朋友"
+      ],
+      "rationale": "明确的宿舍约定能减少摩擦，主动参与集体活动能更快建立归属感。",
+      "observed_outcome": "大约一个月后适应住校生活，睡眠恢复正常。",
+      "limitations": [
+        "适应期长短因人而异，持续严重不适应可以找班主任或心理老师沟通"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-004",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“高一住校初期的适应”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-099",
+      "revision": 1,
+      "contributor_id": "contributor-rongshu",
+      "topic": "study-planning",
+      "subjects": [],
+      "title": "生病请假后有序补课",
+      "problem": "生病请假一周，回校后发现各科都落下了，很着急。",
+      "context": {
+        "stage": "高二",
+        "baseline": "请假约一周",
+        "goal": "在不熬夜的前提下补上落下的内容",
+        "constraints": [
+          "身体刚恢复，不宜高强度学习"
+        ]
+      },
+      "steps": [
+        "回校第一天向同学借笔记，列出各科落下的内容清单",
+        "按照后续课程的依赖程度排序，先补会影响新课理解的内容（如数学物理）",
+        "每天利用自习和课后时间补一到两节，用两周左右补完",
+        "不懂的地方集中整理后找老师答疑"
+      ],
+      "rationale": "按依赖关系排序能保证新课跟得上，分摊到两周避免身体再次透支。",
+      "observed_outcome": "两周后基本跟上进度，期中考试没有明显受影响。",
+      "limitations": [
+        "请假时间较长时应与班主任沟通制订补课安排"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-010",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“生病请假后有序补课”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-046"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    },
+    {
+      "id": "experience-100",
+      "revision": 1,
+      "contributor_id": "contributor-qingning",
+      "topic": "time-management",
+      "subjects": [],
+      "title": "三餐规律，尤其不跳过早餐",
+      "problem": "早上为了多睡几分钟常不吃早餐，上午第三四节课注意力明显下降。",
+      "context": {
+        "stage": "高一到高三",
+        "baseline": "经常不吃早餐",
+        "goal": "保持上午的学习精力",
+        "constraints": []
+      },
+      "steps": [
+        "前一晚准备好第二天的书包和衣服，节省早上时间",
+        "早餐保证有主食、蛋白质（鸡蛋或牛奶）",
+        "课间饿的时候吃一点水果或坚果，不靠零食和含糖饮料提神"
+      ],
+      "rationale": "规律饮食能维持血糖稳定，上午课堂注意力更集中。",
+      "observed_outcome": "上午后两节课的听课状态明显改善。",
+      "limitations": [
+        "有特殊饮食需求或身体状况的同学应遵医嘱"
+      ],
+      "evidence": [
+        {
+          "source_id": "source-001",
+          "source_type": "interview",
+          "basis": "first-person",
+          "summary": "模拟访谈：贡献者以亲身经历说明了“三餐规律，尤其不跳过早餐”的背景、做法与效果（虚构测试数据，非真实来源）。"
+        }
+      ],
+      "open_questions": [],
+      "relations": [
+        {
+          "type": "complements",
+          "experience_id": "experience-056"
+        }
+      ],
+      "review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-01T16:00:00+08:00"
+      }
+    }
+  ]
+}
